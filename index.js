@@ -334,9 +334,9 @@ ${urlPorterJson}
 :::
 
 :::RVX Youtube / Music / Sponsorblock
->>>Youtube RVX>>>Youtube Music RVX>>>Sponsorblock RVX
+>>>Youtube Video RVX>>>Youtube Music RVX>>>Sponsorblock RVX
 
-\`\`\`Youtube RVX
+\`\`\`Youtube Video RVX
 ${rvxYt}
 \`\`\`
 
