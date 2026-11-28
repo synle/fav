@@ -266,8 +266,8 @@ document.addEventListener("NavBeforeLoad", async (e) => {
         .then((r) => r.text())
         .catch(() => ""),
       getUrlPorterConfigs(),
-      fetchAndFormatJson(`${BASHRC_RAW_BASE_URL}/docs/android/rvx-yt.txt`),
-      fetchAndFormatJson(`${BASHRC_RAW_BASE_URL}/docs/android/rvx-yt-music.txt`),
+      fetchAndFormatJson(`${BASHRC_RAW_BASE_URL}/docs/android/rvx-youtube-video.txt`),
+      fetchAndFormatJson(`${BASHRC_RAW_BASE_URL}/docs/android/rvx-youtube-music.txt`),
       fetchAndFormatJson(`${BASHRC_RAW_BASE_URL}/docs/android/sponsorblock.json`),
     ]);
 
