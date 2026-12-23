@@ -4,8 +4,7 @@ Static single-page bookmarks launcher at https://synle.github.io/fav/. No backen
 
 ## Runtime Model
 
-- `index.html` is a generated shell (see Build) that loads
-  `https://synle.github.io/nav-generator/index.js`, which renders the UI and dispatches a `NavBeforeLoad` event.
+- `index.html` is a generated shell (see Build) that loads `https://synle.github.io/nav-generator/index.js`, which renders the UI and dispatches a `NavBeforeLoad` event.
 - `index.js` listens for `NavBeforeLoad`, assembles the schema string (built-in favorites, Android list, URL Porter bookmarks, RVX configs, IP/hosts config), and hands it to the nav generator's `renderSchema`.
 - A nav-generator service worker (`sw-nav.js`) provides offline support and hourly update checks.
 - URL Porter is two-way: `url-porter.jsonc` is fetched at runtime, and the Chrome extension can inject extra bookmarks via a `urlPorterBookmarks` DOM event at load.
@@ -15,7 +14,7 @@ Static single-page bookmarks launcher at https://synle.github.io/fav/. No backen
 - `index.js` — The source of truth: `SITE_SCHEMA` (nav mini-DSL), `getStrongPassword`, and the `NavBeforeLoad` handler composing the final schema.
 - `index.html` — Generated shell. Never hand-edit; `npm run build`.
 - `url-porter.jsonc` — URL Porter extension config: `{ homepage, configs: [[alias, url], ...], bookmarkRules?, ... }`.
-- `url-porter.clean-config.js` — Strips comments from `url-porter.jsonc`, normalizes entries into `[alias, url]` pairs (lowercased alias, `http://` prefix when scheme missing, trailing slashes removed), dedupes, rewrites in place. Preserves optional keys.
+- `url-porter.clean-config.js` — Strips comments from `url-porter.jsonc`, normalizes entries into `[alias, url]` pairs (lowercased alias, `http://` prefix when scheme missing, trailing slashes removed), dedupes, rewrites `url-porter.jsonc` in place, and generates `url-porter.json`. Preserves supported optional settings.
 - `build.sh` — Downloads `index.html` + `dev.sh` templates from nav-generator, runs the cleaner. Idempotent.
 - `dev.sh` — curl'd watcher/server script from `synle/workflows`; watches `*.json *.scss *.jsx *.js`, runs `npm start`.
 - `.github/workflows/` — Shared build workflow caller and a reusable PR artifact cleanup workflow.
