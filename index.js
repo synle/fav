@@ -92,7 +92,7 @@ const SITE_SCHEMA = `
 
   # utils and misc
   ip location | whatismyipaddress.com
-  bashrc | /bashrc/
+  bashrc |tv| https://synle.github.io/bashrc/
   port forwarding | /app/port-forwarding.html
   fix link | /fix-tracking-link/
   nav bookmark generator ||| synle.github.io/nav-generator/index.html?newNav
