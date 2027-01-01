@@ -19,7 +19,7 @@
     ["zillow", "https://www.zillow.com"],
     ["tplinkwifi.net", "http://192.168.1.1"],
     ["tplinkwifi", "http://tplinkwifi.net"],
-    ["ip", "https://browserleaks.com/dns"],
+    ["ip", "https://browserleaks.com/ip"],
     ["googlefi", "https://fi.google.com/account"],
     ["fi", "http://googlefi"],
     ["appscript", "https://script.google.com"],

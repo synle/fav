@@ -91,17 +91,16 @@ const SITE_SCHEMA = `
   code spaces | github.com/codespaces
 
   # utils and misc
-  ip location | whatismyipaddress.com
-  browserleaks dns | browserleaks.com/dns
+  Browserleaks DNS IP Address | browserleaks.com/ip
   bashrc |tv| https://synle.github.io/bashrc/
   port forwarding | /app/port-forwarding.html
   fix link | /fix-tracking-link/
   nav bookmark generator ||| synle.github.io/nav-generator/index.html?newNav
   prettier playground | prettier.io/playground
   home router config | 192.168.1.1
-  torrent | bit.ly/3pVvM2N
-  1337x torrent | 1337x.to
-  ext torrent | ext.to
+  torrent bay | bit.ly/3pVvM2N
+  torrent 1337x | https://bit.ly/4k2oBUc
+  torrent ext | https://bit.ly/3Y1Q2VG
   strong password | javascript://getStrongPassword()
   alpha numeric password | javascript://getStrongPassword(true)
   Multi Factor Auth (MFA) | synle.tplinkdns.com

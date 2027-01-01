@@ -1,5 +1,5 @@
 {
-  "_NOTE": "this file is auto generated, do not edit by hand - 2027-01-01T09:42:20.238Z",
+  "_NOTE": "this file is auto generated, do not edit by hand - 2027-01-01T18:26:25.697Z",
   "homepage": "https://synle.github.io/fav/",
   "configs": [
     ["synle/repo", "https://github.com/synle?tab=repositories"],
@@ -20,7 +20,7 @@
     ["zillow", "https://www.zillow.com"],
     ["tplinkwifi.net", "http://192.168.1.1"],
     ["tplinkwifi", "http://tplinkwifi.net"],
-    ["ip", "https://browserleaks.com/dns"],
+    ["ip", "https://browserleaks.com/ip"],
     ["googlefi", "https://fi.google.com/account"],
     ["fi", "http://googlefi"],
     ["appscript", "https://script.google.com"],
