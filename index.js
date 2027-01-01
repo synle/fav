@@ -92,6 +92,7 @@ const SITE_SCHEMA = `
 
   # utils and misc
   ip location | whatismyipaddress.com
+  browserleaks dns | browserleaks.com/dns
   bashrc |tv| https://synle.github.io/bashrc/
   port forwarding | /app/port-forwarding.html
   fix link | /fix-tracking-link/
@@ -99,6 +100,8 @@ const SITE_SCHEMA = `
   prettier playground | prettier.io/playground
   home router config | 192.168.1.1
   torrent | bit.ly/3pVvM2N
+  1337x torrent | 1337x.to
+  ext torrent | ext.to
   strong password | javascript://getStrongPassword()
   alpha numeric password | javascript://getStrongPassword(true)
   Multi Factor Auth (MFA) | synle.tplinkdns.com
